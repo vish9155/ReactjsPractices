@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "name": "rahul",
+      "roll": 25,
+      "email": "rahul@test.com",
+      "id": "9cec"
+    },
+    {
+      "name": "shalini",
+      "roll": 24,
+      "email": "shalini@test.com",
+      "id": "9138"
+    },
+    {
+      "name": "kush",
+      "roll": "21",
+      "email": "vishaljpkumar4970@gmail.com",
+      "id": "fe91"
+    },
+    {
+      "id": "aa5f",
+      "name": "Deepak",
+      "roll": "21",
+      "email": "deepak@test.com"
+    }
+  ]
+}
